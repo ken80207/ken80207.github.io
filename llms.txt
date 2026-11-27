@@ -1,0 +1,24 @@
+# Ken (Kennily)
+
+> Ken (Kennily): iPhone apps, the Kennily App Guide, curated app lists and open baby growth data.
+
+## Apps
+
+- [Deerly – Baby Tracker & Log](https://apps.kennily.app/guides/deerly.html): Log feeds, sleep and diapers with one hand or by voice, and the whole family sees each entry within seconds.
+- [PriceDog](https://apps.kennily.app/guides/pricedog.html): Track UNIQLO and GU Taiwan prices and get notified when the items you follow go on sale.
+
+## Guide
+
+- [Kennily App Guide](https://apps.kennily.app/)
+
+## Lists
+
+- [Awesome Baby Tracking Apps](https://github.com/ken80207/awesome-baby-tracking-apps): A curated list of iPhone baby tracker apps: newborn feeding, breastfeeding timer, sleep and diaper logs, shared family logging, growth charts and milestones. App Store links, honest notes, maintained by an indie developer.
+- [Awesome Price Tracking Apps](https://github.com/ken80207/awesome-price-tracking-apps): A curated list of iPhone price tracker apps: price history charts, price drop alerts, barcode price comparison, coupons and cashback, plus Taiwan price comparison apps. App Store links and honest notes, maintained by an indie developer.
+
+## Data
+
+- [WHO child growth standards (LMS data)](https://ken80207.github.io/kennily-open-data/who-child-growth/)
+- [Infant sleep duration by age](https://ken80207.github.io/kennily-open-data/infant-sleep/sleep-duration-by-age.json)
+- [Growth percentile calculator](https://ken80207.github.io/kennily-open-data/tools/growth-percentile/)
+- [Wake window calculator](https://ken80207.github.io/kennily-open-data/tools/wake-windows/)
